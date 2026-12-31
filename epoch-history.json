@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:39:25.283707+00:00",
+  "generatedAt": "2026-12-31T04:35:07.654224+00:00",
   "epochs": [
     {
       "epoch": 651,
@@ -179,6 +179,13 @@
     {
       "epoch": 676,
       "expected": 1.7592,
+      "assigned": 0,
+      "minted": 0,
+      "status": "confirmed"
+    },
+    {
+      "epoch": 677,
+      "expected": 1.7545,
       "assigned": 0,
       "minted": null,
       "status": "in-progress"
